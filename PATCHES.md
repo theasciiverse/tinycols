@@ -43,3 +43,9 @@ BSD-3-Clause), from his repository github.com/zedr/tinycols (the
   `asciiverse/tinycols.cast`, the 100x30 catalog preview: the driver reads
   the well from the pane, tries every column and turn of each piece with
   the game's own matching rules (chains included), and plays the best.
+- Windows ARM64 (aarch64-pc-windows-gnu) since 0.8.6+20260901-av.2: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 build; no
+  code change.
+- macOS archives in 0.8.6+20260901-av.2 are carried over unchanged from 0.8.6+20260901-av.1 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
